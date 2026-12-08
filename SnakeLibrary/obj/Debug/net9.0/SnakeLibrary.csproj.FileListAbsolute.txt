@@ -1,0 +1,12 @@
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\bin\Debug\net9.0\SnakeLibrary.deps.json
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\bin\Debug\net9.0\SnakeLibrary.dll
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\bin\Debug\net9.0\SnakeLibrary.pdb
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.csproj.AssemblyReference.cache
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.AssemblyInfoInputs.cache
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.AssemblyInfo.cs
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.csproj.CoreCompileInputs.cache
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.dll
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\refint\SnakeLibrary.dll
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.pdb
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\ref\SnakeLibrary.dll
