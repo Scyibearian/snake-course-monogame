@@ -45,11 +45,50 @@ public class Game1 : Core
         GraphicsDevice.Clear(Color.CornflowerBlue);
 
         // TODO: Add your drawing code here
-        // Begin the sprite batch to prepare for rendering.
-        SpriteBatch.Begin();
 
-        // Draw the logo texture
-        SpriteBatch.Draw(_logo, Vector2.Zero, Color.White);
+        // The bounds of the icon within the texture.
+        Rectangle iconSourceRect = new Rectangle(0, 0, 128, 128);
+
+        // The bounds of the word mark within the texture.
+        Rectangle wordmarkSourceRect = new Rectangle(150, 34, 458, 58);
+
+        // Begin the sprite batch to prepare for rendering.
+        SpriteBatch.Begin(sortMode: SpriteSortMode.FrontToBack);
+
+        // Draw the texture.
+        SpriteBatch.Draw(
+            _logo,                      // texture
+            new Vector2(                // position
+                Window.ClientBounds.Width,
+                Window.ClientBounds.Height) * 0.5f,
+            iconSourceRect,                       // sourceRectangle
+            Color.Green * 0.5f,                // color
+            MathHelper.ToRadians(10),   // rotation
+            new Vector2(        // origin
+                iconSourceRect.Width,
+                iconSourceRect.Height) * 0.5f,
+            new Vector2(1.2f, 0.5f),                       // scale
+            SpriteEffects.FlipHorizontally |    // effects
+            SpriteEffects.FlipVertically,
+            1.0f                        // layerDepth
+        );
+
+        SpriteBatch.Draw(
+            _logo,                      // texture
+            new Vector2(                // position
+                Window.ClientBounds.Width,
+                Window.ClientBounds.Height) * 0.5f,
+            wordmarkSourceRect,                       // sourceRectangle
+            Color.Green * 0.5f,                // color
+            MathHelper.ToRadians(10),   // rotation
+            new Vector2(        // origin
+                wordmarkSourceRect.Width,
+                wordmarkSourceRect.Height) * 0.5f,
+            new Vector2(1.2f, 0.5f),                       // scale
+            SpriteEffects.FlipHorizontally |    // effects
+            SpriteEffects.FlipVertically,
+            0.0f                        // layerDepth
+        );
 
         // Always end the sprite batch when finished.
         SpriteBatch.End();

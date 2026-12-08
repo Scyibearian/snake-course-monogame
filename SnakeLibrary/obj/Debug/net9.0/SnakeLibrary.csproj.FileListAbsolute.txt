@@ -10,3 +10,4 @@ E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeL
 E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\refint\SnakeLibrary.dll
 E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.pdb
 E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\ref\SnakeLibrary.dll
+E:\Not OS or Meta\DocumentsEDrive\MonoGame Projects\snake-course-monogame\SnakeLibrary\obj\Debug\net9.0\SnakeLibrary.sourcelink.json
