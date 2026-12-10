@@ -39,24 +39,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\cyber\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\cyber\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Not OS or Meta\\DocumentsEDrive\\MonoGame Projects\\snake-course-monogame\\SnakeLibrary\\SnakeLibrary.csproj",
+      "projectUniqueName": "C:\\Users\\cyber\\Documents\\MonoGame\\snake-course-monogame\\SnakeLibrary\\SnakeLibrary.csproj",
       "projectName": "SnakeLibrary",
-      "projectPath": "E:\\Not OS or Meta\\DocumentsEDrive\\MonoGame Projects\\snake-course-monogame\\SnakeLibrary\\SnakeLibrary.csproj",
+      "projectPath": "C:\\Users\\cyber\\Documents\\MonoGame\\snake-course-monogame\\SnakeLibrary\\SnakeLibrary.csproj",
       "packagesPath": "C:\\Users\\cyber\\.nuget\\packages\\",
-      "outputPath": "E:\\Not OS or Meta\\DocumentsEDrive\\MonoGame Projects\\snake-course-monogame\\SnakeLibrary\\obj\\",
+      "outputPath": "C:\\Users\\cyber\\Documents\\MonoGame\\snake-course-monogame\\SnakeLibrary\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\cyber\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+        "C:\\Users\\cyber\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"

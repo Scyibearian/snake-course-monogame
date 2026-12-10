@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "jAExPz3lWaA=",
+  "dgSpecHash": "kbLy3XNy5Fw=",
   "success": true,
-  "projectFilePath": "E:\\Not OS or Meta\\DocumentsEDrive\\MonoGame Projects\\snake-course-monogame\\SnakeLibrary\\SnakeLibrary.csproj",
+  "projectFilePath": "C:\\Users\\cyber\\Documents\\MonoGame\\snake-course-monogame\\SnakeLibrary\\SnakeLibrary.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\cyber\\.nuget\\packages\\monogame.framework.native\\3.8.6.1\\monogame.framework.native.3.8.6.1.nupkg.sha512",
     "C:\\Users\\cyber\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",

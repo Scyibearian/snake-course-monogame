@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SnakeLibrary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e44b2e9e4b1d5b6ee36fccd7740c910578012c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("SnakeLibrary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SnakeLibrary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
