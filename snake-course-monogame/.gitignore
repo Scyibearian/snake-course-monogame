@@ -2,8 +2,8 @@
 bin/
 obj/
 
-SnakeLibrary/bin/
-SnakeLibrary/obj/
+/SnakeLibrary/bin/
+/SnakeLibrary/obj/
 
 # Visual Studio
 .vs/
